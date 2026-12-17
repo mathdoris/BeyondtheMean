@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond the Mean Educational Solutions | Private Homeschooling, Math Concierge, Tutoring, PD &amp; AI Consulting</title>
+  <meta name="description" content="Beyond the Mean Educational Solutions: Private 1-on-1 Homeschool Instruction, Executive Math Concierge, 10-Session Tutoring, K to 12 Mathematics and Statistics Workshops, and AI Consulting led by Michael Doris, M.Ed." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B2240',
+              deep: '#07172C',
+              mid: '#1B4D89',
+            },
+            brandOrange: {
+              DEFAULT: '#F37021',
+              hover: '#D95B12',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-brandOrange/20 selection:text-navy">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+      <!-- Brand Logo Lockup -->
+      <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+        <!-- Geometric Vector Logo: Three-Segment Normal Bell Curve with Skewed-Right Orange Tail -->
+        <svg class="w-16 h-10 shrink-0 transition-transform duration-200 group-hover:scale-105" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Beyond the Mean Logo">
+          <defs>
+            <linearGradient id="bellGradNav" x1="20" y1="110" x2="135" y2="12" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0B2240"/>
+              <stop offset="100%" stop-color="#1B4D89"/>
+            </linearGradient>
+          </defs>
+          <!-- Left Bell Segment -->
+          <path d="M12 110 C44 109, 60 16, 86 14 L86 110 Z" fill="url(#bellGradNav)"/>
+          <!-- Crisp Curved Inner Highlight Arc -->
+          <path d="M56 88 C67 60, 74 26, 86 22 L86 26 C76 30, 69 62, 59 88 Z" fill="#FFFFFF" opacity="0.85"/>
+          <!-- Central Tall Column Segment -->
+          <path d="M91 14 C105 18, 114 48, 121 72 L121 110 L91 110 Z" fill="url(#bellGradNav)"/>
+          <!-- Right Lower Tail Segment -->
+          <path d="M126 78 C135 96, 148 107, 168 110 L126 110 Z" fill="#0B2240"/>
+          <!-- Smooth Tapering Skewed-Right Orange Ribbon -->
+          <path d="M91 10 C114 13, 129 60, 156 85 C177 104, 202 109, 224 110 C196 110, 168 106, 146 89 C123 70, 110 24, 91 17 Z" fill="#F37021"/>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-base sm:text-lg tracking-wide text-navy leading-none">BEYOND THE MEAN</span>
+          <span class="text-[10px] sm:text-[11px] font-bold tracking-[0.18em] text-slate-500 mt-1">EDUCATIONAL SOLUTIONS</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7">
+        <a href="#concierge" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">Homeschool, Concierge &amp; Tutoring</a>
+        <a href="#ai-consulting" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">AI Consulting</a>
+        <a href="#workshops" class="text-sm font-semibold text-slate-600 hover:text-navy transition-colors">Workshops</a>
+        <a href="#contact" class="px-4 py-2.5 rounded-lg bg-brandOrange hover:bg-brandOrange-hover text-white text-sm font-bold shadow-sm transition-all">Inquire Now</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" type="button" class="md:hidden p-2.5 rounded-lg text-navy hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Nav -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3">
+      <a href="#concierge" class="block py-2 text-sm font-semibold text-slate-700 hover:text-navy">Homeschool, Concierge &amp; Tutoring</a>
+      <a href="#ai-consulting" class="block py-2 text-sm font-semibold text-slate-700 hover:text-navy">AI Consulting</a>
+      <a href="#workshops" class="block py-2 text-sm font-semibold text-slate-700 hover:text-navy">Workshops</a>
+      <a href="#contact" class="block w-full text-center py-2.5 rounded-lg bg-brandOrange text-white text-sm font-bold">Inquire Now</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-white via-slate-50 to-sky-50/70 border-b border-slate-200 py-14 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      
+      <!-- Left Column: Headline, Mission, Actions, Credentials -->
+      <div class="lg:col-span-7">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brandOrange bg-brandOrange/10 px-3.5 py-1.5 rounded-full mb-5">
+          Secondary Math &bull; AP Statistics &bull; AI Consulting
+        </span>
+        <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-[1.15] mb-6">
+          Individual Student Stories. <span class="text-brandOrange">District-Wide Growth.</span>
+        </h1>
+
+        <!-- Mission Statement Box -->
+        <div class="bg-white border-l-4 border-brandOrange rounded-r-xl p-5 sm:p-6 shadow-md shadow-navy/5 mb-8">
+          <p class="text-base sm:text-lg text-slate-800 leading-relaxed">
+            <strong class="text-navy">Our Mission:</strong> Going <em>beyond the mean</em> means diving deep into students and their individual stories, while moving district averages up at the exact same time. Both can be a focus.
+          </p>
+        </div>
+
+        <!-- Primary CTAs -->
+        <div class="flex flex-wrap gap-3.5 mb-8">
+          <a href="#concierge" class="px-6 py-3.5 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm sm:text-base shadow-lg shadow-brandOrange/25 transition-all hover:-translate-y-0.5">
+            Homeschooling, Concierge &amp; Tutoring
+          </a>
+          <a href="#ai-consulting" class="px-6 py-3.5 rounded-xl border-2 border-navy text-navy hover:bg-navy hover:text-white font-bold text-sm sm:text-base transition-all">
+            AI Consulting &amp; Workshops
+          </a>
+        </div>
+
+        <!-- Credentials Strip -->
+        <div class="flex flex-wrap gap-x-6 gap-y-2.5 text-xs sm:text-sm font-semibold text-slate-600">
+          <span class="flex items-center gap-1.5">
+            <span class="text-brandOrange font-extrabold">✓</span> 23 Years High School Math &amp; AP Statistics
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-brandOrange font-extrabold">✓</span> College Board AP Exam Reader
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="text-brandOrange font-extrabold">✓</span> M.Ed. + 45 Graduate Credits
+          </span>
+        </div>
+      </div>
+
+      <!-- Right Column: Featured Brand Lockup Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-white border border-slate-200 rounded-2xl p-8 sm:p-10 text-center shadow-xl shadow-navy/5">
+          <svg class="w-56 h-28 mx-auto" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="bellGradHero" x1="20" y1="110" x2="135" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0B2240"/>
+                <stop offset="100%" stop-color="#1B4D89"/>
+              </linearGradient>
+            </defs>
+            <!-- Left Bell Segment -->
+            <path d="M12 110 C44 109, 60 16, 86 14 L86 110 Z" fill="url(#bellGradHero)"/>
+            <!-- Crisp Curved Inner Highlight Arc -->
+            <path d="M56 88 C67 60, 74 26, 86 22 L86 26 C76 30, 69 62, 59 88 Z" fill="#FFFFFF" opacity="0.85"/>
+            <!-- Central Tall Column Segment -->
+            <path d="M91 14 C105 18, 114 48, 121 72 L121 110 L91 110 Z" fill="url(#bellGradHero)"/>
+            <!-- Right Lower Tail Segment -->
+            <path d="M126 78 C135 96, 148 107, 168 110 L126 110 Z" fill="#0B2240"/>
+            <!-- Smooth Tapering Skewed-Right Orange Ribbon -->
+            <path d="M91 10 C114 13, 129 60, 156 85 C177 104, 202 109, 224 110 C196 110, 168 106, 146 89 C123 70, 110 24, 91 17 Z" fill="#F37021"/>
+          </svg>
+          <div class="font-display font-extrabold text-2xl tracking-wider text-navy mt-3">BEYOND THE MEAN</div>
+          <div class="text-xs font-bold tracking-[0.22em] text-slate-500 mt-1 pb-5 border-b border-slate-200">EDUCATIONAL SOLUTIONS</div>
+          <p class="text-sm text-slate-600 mt-5 leading-relaxed">
+            Led by <strong class="text-navy">Michael Doris, M.Ed. (+ 45 Graduate Credits)</strong>: practicing high school mathematics educator, College Board AP Statistics Reader, and AI Consultant.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Private Homeschooling, Math Concierge, and Tutoring Section -->
+  <section id="concierge" class="py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brandOrange bg-brandOrange/10 px-3.5 py-1.5 rounded-full mb-3">
+          For Families &amp; Students
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy mb-4">Private Homeschooling, Math Concierge, and Tutoring</h2>
+        <p class="text-base sm:text-lg text-slate-600">
+          Three distinct levels of personalized instruction, from full-course private homeschool leadership to monthly academic management and targeted 10-session tutoring.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+        
+        <!-- Tier 1: Private 1-on-1 Homeschool Instruction (Email for Rates & Availability) -->
+        <div class="bg-white border-2 border-navy rounded-2xl p-6 sm:p-8 shadow-lg shadow-navy/5 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-navy-mid">Full-Course Instruction &amp; Curriculum</span>
+              <span class="text-xs font-bold bg-navy/10 text-navy px-2.5 py-1 rounded-full">Limited Roster</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-navy mt-2">Private 1-on-1 Homeschool Instruction</h3>
+
+            <div class="my-5 p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="font-display text-lg font-extrabold text-navy">
+                Email for Rates &amp; Availability
+              </div>
+              <p class="mt-1 text-xs sm:text-sm text-slate-600">
+                Complete bespoke course delivery for families seeking dedicated subject-matter mastery.
+              </p>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+              <li class="flex items-start gap-2.5">
+                <span class="text-brandOrange font-extrabold mt-0.5">✓</span>
+                <div>
+                  <strong class="text-navy">3 Hours of Live 1-on-1 Class Weekly:</strong> Dedicated private instruction tailored to your student's pace and depth of inquiry.
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brandOrange font-extrabold mt-0.5">✓</span>
+                <div>
+                  <strong class="text-navy">Complete Custom Curriculum &amp; Pacing:</strong> Full scope and sequence designed around deep conceptual understanding rather than generic worksheets.
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brandOrange font-extrabold mt-0.5">✓</span>
+                <div>
+                  <strong class="text-navy">Bespoke Homework, Quizzes &amp; Unit Tests:</strong> Custom-written daily assignments and formal assessments built for your student's course.
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-brandOrange font-extrabold mt-0.5">✓</span>
+                <div>
+                  <strong class="text-navy">Full Grading, Applets &amp; Mastery Reports:</strong> Detailed diagnostic grading, custom interactive visual applets, and formal academic progress documentation.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <a href="mailto:mike@beyondthemean.org?subject=Private%20Homeschooling%20Inquiry" class="w-full py-3.5 px-5 rounded-xl bg-navy hover:bg-navy-deep text-white font-bold text-sm text-center shadow-md transition-all">
+            Email for Rates &amp; Availability
+          </a>
+        </div>
+
+        <!-- Tier 2: Executive Math Concierge ($1,400 / month — ONLY price on page) -->
+        <div class="bg-navy text-white rounded-2xl p-6 sm:p-8 shadow-xl flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-brandOrange">All-Inclusive Monthly Retainer</span>
+              <span class="text-xs font-bold bg-white/10 text-slate-200 px-2.5 py-1 rounded-full">Most Comprehensive</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-white mt-2">Executive Math Concierge</h3>
+
+            <!-- Only Price Shown on Page -->
+            <div class="my-5 p-4 rounded-xl bg-white/10 border border-white/15">
+              <div class="font-display text-3xl sm:text-4xl font-extrabold text-brandOrange leading-none">
+                $1,400 <span class="text-sm font-semibold text-slate-300">/ month</span>
+              </div>
+              <p class="mt-2 text-xs sm:text-sm text-slate-200">
+                Complete weekly tutoring, daily accountability, gradebook oversight, and custom remediation applets.
+              </p>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-slate-100 mb-8">
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded bg-brandOrange text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <div>
+                  <strong class="text-white">4 Private 1-on-1 Zoom Sessions per Month</strong> (60 minutes each) focused on conceptual mastery and AP/exam rubrics.
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded bg-brandOrange text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <div>
+                  <strong class="text-white">Nightly Student Homework Check-Ins</strong> and reminders directly with your student so assignments stay on track.
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded bg-brandOrange text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <div>
+                  <strong class="text-white">Active School Gradebook Monitoring</strong> with weekly progress reports sent straight to parents.
+                </div>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded bg-brandOrange text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">4</span>
+                <div>
+                  <strong class="text-white">Personalized HTML/Desmos Remediation Applets</strong> custom-coded around your student's exact misconceptions.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <a href="mailto:mike@beyondthemean.org?subject=Math%20Concierge%20Inquiry" class="w-full py-3.5 px-5 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm text-center shadow-lg shadow-black/20 transition-all">
+            Reserve a Concierge Spot
+          </a>
+        </div>
+
+        <!-- Tier 3: Private 1-on-1 Tutoring (10-Session Packages, Email for Availability) -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-lg shadow-navy/5 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-navy-mid">Focused 1-on-1 Instruction</span>
+            <h3 class="font-display text-2xl font-extrabold text-navy mt-2">Private 1-on-1 Tutoring</h3>
+
+            <div class="my-5 p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <div class="font-display text-lg font-extrabold text-navy">
+                10-Session Packages
+              </div>
+              <p class="mt-1 text-xs sm:text-sm text-slate-600">
+                Structured 10-session blocks tailored to course pacing, unit assessments, and exam preparation.
+              </p>
+            </div>
+
+            <div class="mb-5">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-navy mb-2.5">Courses Supported</div>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-center gap-2"><span class="text-brandOrange font-extrabold">✓</span> Algebra I &amp; Algebra II</li>
+                <li class="flex items-center gap-2"><span class="text-brandOrange font-extrabold">✓</span> Geometry &amp; Precalculus</li>
+                <li class="flex items-center gap-2"><span class="text-brandOrange font-extrabold">✓</span> AP Precalculus</li>
+                <li class="flex items-center gap-2"><span class="text-brandOrange font-extrabold">✓</span> AP Statistics (Exam Reader Insight)</li>
+              </ul>
+            </div>
+
+            <div class="pt-4 border-t border-slate-200 mb-8">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-navy mb-1.5">Session Focus</div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Targeted conceptual mastery, error-pattern diagnosis, custom visual applets, and free-response rubric coaching.
+              </p>
+            </div>
+          </div>
+
+          <a href="mailto:mike@beyondthemean.org?subject=10-Session%20Tutoring%20Package%20Inquiry" class="w-full py-3.5 px-5 rounded-xl border-2 border-navy text-navy hover:bg-navy hover:text-white font-bold text-sm text-center transition-all">
+            Email for Availability
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Consulting Section -->
+  <section id="ai-consulting" class="bg-navy-deep text-white py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-14">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brandOrange bg-brandOrange/15 px-3.5 py-1.5 rounded-full mb-3">
+          For Districts, Schools &amp; Educational Organizations
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-4">
+          AI Consultant &amp; Instructional Systems Design
+        </h2>
+        <p class="text-base sm:text-lg text-slate-300">
+          Practical, human-in-the-loop AI integration led by a practicing high school mathematics and AP Statistics educator, not a software vendor.
+        </p>
+      </div>
+
+      <!-- Game Theory & First Principles Callout -->
+      <div class="bg-white/[0.06] border border-brandOrange/40 border-l-4 border-l-brandOrange rounded-2xl p-6 sm:p-8 mb-10">
+        <h3 class="font-display text-sm sm:text-base font-extrabold uppercase tracking-wider text-brandOrange mb-3">
+          Incentive Structures &amp; First Principles
+        </h3>
+        <p class="text-slate-100 text-base sm:text-lg leading-relaxed mb-4">
+          Traditional educational software and third-party testing platforms often reward compliance, clicks, and testing volume rather than deep conceptual mastery. When institutional incentives measure box-checking instead of student reasoning, teachers burn out and students memorize fragile procedures.
+        </p>
+        <p class="text-slate-200 text-base sm:text-lg leading-relaxed">
+          <strong class="text-white">Beyond the Mean</strong> realigns that payoff matrix. As an AI Consultant, Michael Doris helps schools and organizations treat AI not as a shortcut or generic content mill, but as an <strong class="text-brandOrange">execution multiplier</strong>: pairing human pedagogical judgment with custom interactive simulators, clean data diagnostics, and copyright-safe curriculum design so teachers reclaim time while student mastery climbs.
+        </p>
+      </div>
+
+      <!-- EdTech ROI & Legacy Vendor Replacement Block -->
+      <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-8 lg:p-10 mb-10 shadow-2xl border border-slate-200">
+        <div class="max-w-3xl mb-7">
+          <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brandOrange bg-brandOrange/10 px-3 py-1 rounded-full mb-2.5">
+            District Budget &amp; EdTech ROI Audit
+          </span>
+          <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-navy mb-3">
+            Breaking Free from Recurring Per-Pupil EdTech Bloat
+          </h3>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            School districts routinely spend tens of thousands of dollars every single year renewing rigid assessment warehouses, diagnostic licenses, and generic skill-and-drill subscriptions that never match your actual pacing guide. Based on published K to 12 procurement schedules, here is what legacy platforms typically drain from district budgets annually:
+          </p>
+        </div>
+
+        <!-- Legacy Vendor Cost Comparison Table -->
+        <div class="overflow-x-auto rounded-xl border border-slate-200 mb-7">
+          <table class="w-full text-left border-collapse min-w-[680px]">
+            <thead>
+              <tr class="bg-navy text-white text-xs font-extrabold uppercase tracking-wider">
+                <th class="py-3.5 px-4">Legacy Platform</th>
+                <th class="py-3.5 px-4">Typical Public Per-Pupil Pricing</th>
+                <th class="py-3.5 px-4">Typical Annual District Outlay</th>
+                <th class="py-3.5 px-4">Instructional Limitation</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-sm">
+              <tr class="bg-white hover:bg-slate-50/80">
+                <td class="py-4 px-4 align-top">
+                  <strong class="text-navy block">LinkIt!</strong>
+                  <span class="text-xs text-slate-500">Data Warehousing, Benchmarks &amp; Testing</span>
+                </td>
+                <td class="py-4 px-4 align-top font-semibold text-slate-800">
+                  ~$5 to $15+ per student/year, plus per-school analytics, data processing, and training add-ons
+                </td>
+                <td class="py-4 px-4 align-top font-extrabold text-brandOrange">
+                  $25,000 to $80,000+ / yr
+                </td>
+                <td class="py-4 px-4 align-top text-slate-600">
+                  Heavy administrative reporting overhead; generic benchmark items often test formatting rather than local classroom instruction.
+                </td>
+              </tr>
+              <tr class="bg-slate-50/50 hover:bg-slate-50">
+                <td class="py-4 px-4 align-top">
+                  <strong class="text-navy block">Curriculum Associates i-Ready</strong>
+                  <span class="text-xs text-slate-500">Diagnostic &amp; Personalized Instruction</span>
+                </td>
+                <td class="py-4 px-4 align-top font-semibold text-slate-800">
+                  ~$22 to $34+ per student per subject/year ($44 to $68+ per student for Math + Reading)
+                </td>
+                <td class="py-4 px-4 align-top font-extrabold text-brandOrange">
+                  $40,000 to $120,000+ / yr
+                </td>
+                <td class="py-4 px-4 align-top text-slate-600">
+                  High recurring per-pupil SaaS lock-in; students spend hours on screen-based modules disconnected from teacher-led lessons.
+                </td>
+              </tr>
+              <tr class="bg-white hover:bg-slate-50/80">
+                <td class="py-4 px-4 align-top">
+                  <strong class="text-navy block">IXL Learning</strong>
+                  <span class="text-xs text-slate-500">District Site Licenses &amp; Skill Practice</span>
+                </td>
+                <td class="py-4 px-4 align-top font-semibold text-slate-800">
+                  ~$14/student (1 subject), ~$19.50 (Math + ELA), ~$24.50 (all 4 core subjects) plus analytics add-ons
+                </td>
+                <td class="py-4 px-4 align-top font-extrabold text-brandOrange">
+                  $15,000 to $75,000+ / yr
+                </td>
+                <td class="py-4 px-4 align-top text-slate-600">
+                  Encourages procedural guessing and punitive SmartScore chasing instead of deep conceptual reasoning.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- How Human-in-the-Loop AI Replaces Vendor Bloat -->
+        <div class="bg-sky-50 border border-sky-200 rounded-xl p-5 sm:p-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-3xl">
+            <h4 class="font-display text-lg font-extrabold text-navy">
+              The Beyond the Mean Alternative: Own Your Curriculum &amp; Diagnostics at a Fraction of the Cost
+            </h4>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Instead of paying six figures every year to rent rigid third-party software, <strong>Beyond the Mean Educational Solutions</strong> trains your teachers, supervisors, and data teams to use human-in-the-loop AI workflows to build unlimited parallel assessments, custom browser-based remediation applets, and item-level misconception diagnostics aligned directly to your district's exact scope and sequence. Your district keeps 100% ownership of every assessment and interactive tool, with zero recurring per-pupil SaaS lock-in.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=District%20EdTech%20Audit%20%26%20AI%20Consulting%20Inquiry" class="px-5 py-3.5 rounded-xl bg-navy hover:bg-navy-deep text-white font-bold text-sm shrink-0 shadow-md transition-all">
+            Request a District EdTech Audit
+          </a>
+        </div>
+      </div>
+
+      <!-- Three AI Consulting Pillars -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <div class="bg-white/[0.05] border border-white/10 rounded-2xl p-6 sm:p-7">
+          <h3 class="font-display text-lg font-bold text-white mb-2.5">1. Human-in-the-Loop AI Workflows &amp; Policy</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Helping departments and school leaders establish practical AI guardrails, prompting pipelines, and verification workflows to build copyright-safe parallel assessments and targeted remediation without doubling prep time.
+          </p>
+        </div>
+        <div class="bg-white/[0.05] border border-white/10 rounded-2xl p-6 sm:p-7">
+          <h3 class="font-display text-lg font-bold text-white mb-2.5">2. Custom Interactive Classroom Applets &amp; Simulators</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Designing lightweight, browser-based HTML and Desmos visualizations tailored to your exact curriculum, giving students hands-on intuition for algebraic structure, functions, and statistical distributions without new software licenses.
+          </p>
+        </div>
+        <div class="bg-white/[0.05] border border-white/10 rounded-2xl p-6 sm:p-7">
+          <h3 class="font-display text-lg font-bold text-white mb-2.5">3. Assessment &amp; Data Diagnostics</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Going beyond raw test averages to uncover item-level misconception clusters across courses and grade bands, turning benchmark and classroom data into clear instructional next steps.
+          </p>
+        </div>
+      </div>
+
+      <!-- AI Consulting CTA -->
+      <div class="text-center">
+        <a href="mailto:mike@beyondthemean.org?subject=AI%20Consulting%20Inquiry" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm sm:text-base shadow-lg shadow-black/25 transition-all">
+          Email to Schedule an AI Consultation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- K to 12 Workshops Section -->
+  <section id="workshops" class="py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mx-auto text-center mb-8">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brandOrange bg-brandOrange/10 px-3.5 py-1.5 rounded-full mb-3">
+          Professional Development
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy mb-4">K to 12 Workshops &amp; Teacher Training</h2>
+        <p class="text-base sm:text-lg text-slate-600">
+          High-impact, classroom-tested sessions for Superintendent's Conference Days, department PLCs, and regional leadership cohorts.
+        </p>
+      </div>
+
+      <!-- Delivery Pills -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12">
+        <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-navy shadow-sm">
+          Delivered In-Person (On-Site) or Live Online
+        </span>
+        <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-navy shadow-sm">
+          90-Min PLCs &bull; Half-Day &bull; Full-Day Intensives
+        </span>
+        <span class="bg-white border border-slate-200 px-4 py-2 rounded-full text-xs sm:text-sm font-bold text-navy shadow-sm">
+          Customized to District Curriculum
+        </span>
+      </div>
+
+      <!-- 8 Workshops Grid across 3 Strands -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Workshop 1 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 1 &bull; Vertical &amp; Cross-Department Alignment</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">1. One Language for Data: Aligning Math &amp; Science Instruction</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Grades 6 to 12 Math &amp; Science Teachers, Supervisors</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Builds a shared vocabulary across departments for variables, variability, error, correlation vs. causation, and graphing conventions so students transfer quantitative reasoning seamlessly between math class and the lab.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20One%20Language%20for%20Data" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 2 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 1 &bull; Vertical &amp; Cross-Department Alignment</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">2. Bridging the K to 12 Divide: From Arithmetic Foundations to Algebraic Thinking</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Elementary (K to 5), Middle (6 to 8) &amp; High School (9 to 12) Educators</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Closes the vertical communication gap between elementary and secondary math teams, showing K to 5 teachers where number sense pays off in Algebra and helping secondary teachers build directly on foundational models.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20Bridging%20the%20K%20to%2012%20Divide" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 3 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 1 &bull; Vertical &amp; Cross-Department Alignment</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">3. Bridging Algebra to Calculus: Teaching Structure Before Rules</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Grades 8 to 12 Math Teachers (Algebra I through AP Calculus)</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Targets the algebraic habits that make or break AP Calculus: function composition, domain restrictions, rational and exponential structure, and multi-representation fluency.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20Bridging%20Algebra%20to%20Calculus" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 4 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 2 &bull; Practical Classroom AI</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">4. AI for Assessment &amp; Targeted Remediation</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Grades 6 to 12 Math &amp; Science Teachers, Special Educators</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Learn sustainable workflows to generate parallel, copyright-safe practice items, diagnose student work patterns, and launch targeted remediation loops without doubling prep time.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20AI%20for%20Assessment%20and%20Targeted%20Remediation" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 5 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 2 &bull; Practical Classroom AI</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">5. No-Code Interactive Applets: Building Classroom Simulations with AI</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Grades 6 to 12 Math, Statistics &amp; Science Teachers</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Teachers use AI to build custom, browser-based interactive HTML simulations tailored to their exact lessons, with no coding background required.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20No-Code%20Interactive%20Applets" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 6 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 2 &bull; Practical Classroom AI</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">6. AI as a Data Co-Pilot: Cleaning, Exploring &amp; Analyzing Classroom Data</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Teachers, Department Chairs, Data Teams &amp; Administrators</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              A privacy-aware workshop on inspecting item-level assessment results, uncovering misconception clusters, and turning spreadsheets into clear instructional next steps.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20AI%20as%20a%20Data%20Co-Pilot" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 7 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 3 &bull; Pedagogy &amp; Statistics Mastery</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">7. Statistics from Scratch: How to Teach Statistical Thinking from Day One</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: Grades 6 to 12 Math Teachers, New AP Stats Teachers, Science Teachers</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Builds genuine statistical intuition (variability, study design, simulation, and contextual interpretation) from the ground up rather than treating statistics as calculator button-pushing.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20Statistics%20from%20Scratch" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+        <!-- Workshop 8 -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-brandOrange mb-1.5">Strand 3 &bull; Pedagogy &amp; Statistics Mastery</div>
+            <h3 class="font-display text-lg font-bold text-navy mb-1">8. Anticipating the Misstep: Diagnosing &amp; Leveraging Common Student Mistakes</h3>
+            <div class="text-xs font-semibold text-navy-mid mb-3">Audience: K to 12 Mathematics Teachers &amp; Instructional Coaches</div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Shifts error analysis from post-test grading to proactive lesson design, mapping predictable algebraic and statistical misconceptions before teaching a unit.
+            </p>
+          </div>
+          <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry%3A%20Anticipating%20the%20Misstep" class="inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-brandOrange transition-colors w-fit">
+            Email to Contact <span>&rarr;</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Workshop Contact Banner -->
+      <div class="mt-10 bg-white border-2 border-navy rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <h3 class="font-display text-xl font-extrabold text-navy">Planning a Superintendent's Conference Day or Department Series?</h3>
+          <p class="text-sm sm:text-base text-slate-600 mt-1">
+            All workshops are available <strong>in-person</strong> or <strong>live online</strong> and tailored to your district's schedule and goals.
+          </p>
+        </div>
+        <a href="mailto:mike@beyondthemean.org?subject=Workshop%20Inquiry" class="px-6 py-3.5 rounded-xl bg-navy hover:bg-navy-deep text-white font-bold text-sm sm:text-base shrink-0 transition-all">
+          Email to Contact
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Inquiry Section -->
+  <section id="contact" class="bg-sky-50/80 border-t border-slate-200 py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      
+      <!-- Left Info -->
+      <div class="lg:col-span-5">
+        <span class="inline-block text-xs font-extrabold uppercase tracking-widest text-brandOrange bg-brandOrange/10 px-3.5 py-1.5 rounded-full mb-3">
+          Get Started
+        </span>
+        <h2 class="font-display text-3xl font-extrabold text-navy mb-4">Start a Conversation</h2>
+        <p class="text-slate-600 mb-6 leading-relaxed">
+          Whether you are a parent looking for Executive Math Concierge support or 10-session tutoring, or a school leader planning professional development and AI consulting, reach out directly.
+        </p>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm text-sm">
+          <div>
+            <span class="font-bold text-navy block">Direct Email</span>
+            <a href="mailto:mike@beyondthemean.org" class="text-brandOrange font-bold hover:underline">mike@beyondthemean.org</a>
+          </div>
+          <div class="pt-3 border-t border-slate-100">
+            <span class="font-bold text-navy block">Private Homeschooling, Math Concierge &amp; Tutoring</span>
+            <span class="text-slate-600">Private 1-on-1 Homeschool Instruction (3 hrs/wk + full curriculum, HW, quizzes, and tests; email for rates), Executive Math Concierge ($1,400/month), and structured 10-session 1-on-1 tutoring packages.</span>
+          </div>
+          <div class="pt-3 border-t border-slate-100">
+            <span class="font-bold text-navy block">District EdTech Audits, AI Consulting &amp; Workshops</span>
+            <span class="text-slate-600">Available In-Person or Live Online for schools, districts, and educational organizations. Email to contact.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Interactive Form -->
+      <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-lg shadow-navy/5">
+        <form id="inquiryForm" onsubmit="handleInquirySubmit(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="name" class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Your Name</label>
+              <input type="text" id="name" required placeholder="Parent, Supervisor, or Administrator" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy focus:ring-2 focus:ring-navy/10" />
+            </div>
+            <div>
+              <label for="email" class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Email Address</label>
+              <input type="email" id="email" required placeholder="you@example.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy focus:ring-2 focus:ring-navy/10" />
+            </div>
+          </div>
+
+          <div>
+            <label for="service" class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Area of Interest</label>
+            <select id="service" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-navy focus:ring-2 focus:ring-navy/10">
+              <option value="Private 1-on-1 Homeschool Inquiry">Private 1-on-1 Homeschool Instruction (Email for Rates)</option>
+              <option value="Executive Math Concierge ($1,400/month)">Executive Math Concierge ($1,400/month)</option>
+              <option value="Private 1-on-1 Tutoring (10-Session Package)">Private 1-on-1 Tutoring (10-Session Package)</option>
+              <option value="District EdTech Audit & AI Consulting">District EdTech Audit &amp; AI Consulting</option>
+              <option value="District Workshop (In-Person)">District Workshop (In-Person)</option>
+              <option value="District Workshop (Live Online)">District Workshop (Live Online)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-navy mb-1.5">Details (Student Course / District Goals / Preferred Dates)</label>
+            <textarea id="message" rows="4" required placeholder="Tell me a bit about your student or your organization's goals..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-navy focus:ring-2 focus:ring-navy/10"></textarea>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button type="submit" class="px-6 py-3.5 rounded-xl bg-brandOrange hover:bg-brandOrange-hover text-white font-bold text-sm shadow-md shadow-brandOrange/20 transition-all cursor-pointer">
+              Compose Email to mike@beyondthemean.org
+            </button>
+            <button type="button" onclick="copyEmailDraft()" class="px-4 py-3.5 rounded-xl border border-slate-300 hover:border-navy text-navy font-semibold text-sm transition-all cursor-pointer">
+              Copy Draft to Clipboard
+            </button>
+          </div>
+
+          <!-- Status Banner -->
+          <div id="formStatus" class="hidden rounded-xl p-4 text-sm font-medium"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-deep text-slate-400 py-10 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div class="flex items-center gap-3">
+        <svg class="w-12 h-6 shrink-0" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 110 C44 109, 60 16, 86 14 L86 110 Z" fill="#1B4D89"/>
+          <path d="M56 88 C67 60, 74 26, 86 22 L86 26 C76 30, 69 62, 59 88 Z" fill="#FFFFFF" opacity="0.75"/>
+          <path d="M91 14 C105 18, 114 48, 121 72 L121 110 L91 110 Z" fill="#1B4D89"/>
+          <path d="M126 78 C135 96, 148 107, 168 110 L126 110 Z" fill="#1E3A8A"/>
+          <path d="M91 10 C114 13, 129 60, 156 85 C177 104, 202 109, 224 110 C196 110, 168 106, 146 89 C123 70, 110 24, 91 17 Z" fill="#F37021"/>
+        </svg>
+        <div>
+          <div class="font-display font-extrabold text-white text-sm tracking-wider">BEYOND THE MEAN EDUCATIONAL SOLUTIONS</div>
+          <div class="text-xs text-slate-400">Individual Student Stories. District-Wide Growth.</div>
+        </div>
+      </div>
+      <div class="text-xs">
+        &copy; 2026 Beyond the Mean Educational Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Build formatted email text
+    function buildEmailPayload() {
+      const name = document.getElementById('name').value.trim() || 'Prospective Client';
+      const email = document.getElementById('email').value.trim() || '(Not provided)';
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim() || 'Please send more information.';
+      const subject = `${service} | ${name}`;
+      const body = `Name: ${name}\nReply Email: ${email}\nInterest: ${service}\n\n${message}`;
+      return { subject, body };
+    }
+
+    // Handle form submission via mailto and visual confirmation banner
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      const { subject, body } = buildEmailPayload();
+      const statusBox = document.getElementById('formStatus');
+      statusBox.className = 'rounded-xl p-4 text-sm font-medium bg-emerald-50 border border-emerald-200 text-emerald-900 block';
+      statusBox.innerHTML = `Opening your email client addressed to <strong>mike@beyondthemean.org</strong> with subject <em>"${subject}"</em>. If your mail app does not open automatically, click <strong>Copy Draft to Clipboard</strong>.`;
+      window.location.href = `mailto:mike@beyondthemean.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    // Copy draft fallback for browser or iFrame environments
+    function copyEmailDraft() {
+      const { subject, body } = buildEmailPayload();
+      const fullText = `To: mike@beyondthemean.org\nSubject: ${subject}\n\n${body}`;
+      const tempArea = document.createElement('textarea');
+      tempArea.value = fullText;
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        const statusBox = document.getElementById('formStatus');
+        statusBox.className = 'rounded-xl p-4 text-sm font-medium bg-sky-50 border border-sky-200 text-navy block';
+        statusBox.innerHTML = `Copied your formatted inquiry for <strong>mike@beyondthemean.org</strong> to the clipboard!`;
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempArea);
+    }
+  </script>
+</body>
+</html>
